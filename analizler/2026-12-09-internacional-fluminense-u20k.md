@@ -14,3 +14,10 @@ Nesine, ESPN, Livescore, FotMob(401)'da yok. Kalan ~35 dk, geride olan Inter'e +
 | Fluminense gol atar | %45 | 2,2 | ≥2,3 |
 
 Karar: SINIRLI AVANTAJ değil, BAHİS YAPMA (veri yok, kadın U20, canlı oran bilinmiyor). Yalnız MS 2 ≥1,31 bulunursa 50 ₺ düşük güven.
+
+## Güncelleme 01:55 TSİ (63', 1-2) — kampanya verisiyle
+Inter Copinha: 4G, 14:3 (Botafogo 2-0, Santos 4-2, Sport 5-1, Vasco 3-0), turnuvanın en iyi derecesi; 2026 Brasileirão Sub20 F'de yarı finalde Flamengo'ya elendi.
+Flu Copinha: 4G (biri penaltılarla), 8:3 (Vitória 2-0, Criciúma 1-0, São Paulo 3-1, Corinthians 2-2 p 7-6); 2024 şampiyonu.
+Flashscore Flu'yu "U20 M" etiketliyor → maç öncesi oran (1,79–1,86 Flu) yanlış eşleşmiş olabilir, piyasaya güven düşürüldü.
+Temkinli (piyasa+kampanya): Flu kazanır %72 (eşik 1,46), Inter gol %40 (eşik 2,63), 3,5 Üst %61 (eşik 1,72), beraberlik→penaltı %22.
+Karar: BAHİS YAPMA.
